@@ -1,10 +1,12 @@
 # QuickPay Backend
 
-This is my submission for Assignment 1. It's a CLI app for the QuickPay e-wallet system.
+Prudence Bassey - 201570439
+
+Assignment 1 on Software Verification and Validation. It's a CLI app for the QuickPay e-wallet system.
 
 ## How to run
 
-You need Python3 installed. Then just run:
+You need Python3 installed on mac, if you are using windows is jus python. Then just run:
 
 ```
 python3 main.py
@@ -72,3 +74,15 @@ receiver user id: jane2
 amount to transfer: 100
   OK: {'success': True, 'transferred': 100.0, 'fee_charged': 1.0, 'total_deducted': 101.0, 'sender_balance': 1899.0}
 ```
+choice: 4
+
+[view account]
+'user_id': 'prudy', 'name': 'prudence bas', 'email': 'prudeema@gmail.com', 'age': 21, 'balance': 2500.0}
+
+choice: 5
+
+[list users]
+[All Users]
+  ola1 | ola akin | balance: 1000.0
+  prud | prudence b | balance: 1990.0
+  prudy | prudence bas | balance: 2500.0
